@@ -1,0 +1,6 @@
+*.o
+*.a
+obj/
+test_runner
+test_valgrind_runner
+compile_commands.json
